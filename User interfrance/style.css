@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+header a:hover{
+    text-decoration: dashed;
+    color: aqua;
+}
+
+header{
+    background-color: rgb(34, 34, 34);
+    height: 80px;
+    width: 100%;
+}
+header h1{
+    position: absolute;
+    left: 2vw;
+    top: 0;
+    line-height: 80px;
+    color: aliceblue;
+}
+header a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+header ul {
+    position: absolute;
+    right: 2vw;
+    top: 0;
+    line-height: 80px;
+}
+
+header li {
+    display: inline;
+    margin-right: 2vw;
+}
+
+section h2{
+    position: absolute;
+    left: 2vw;
+    font-size: 30px;
+}
+section form{
+    position: absolute;
+    margin-top: 200px;
+    left: 5vw;
+    top: -5vw;
+    font-size: 20px;
+}
+
+
+.applyform{
+    background-color: burlywood;
+    color: #8b0000;
+    height: 80vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
